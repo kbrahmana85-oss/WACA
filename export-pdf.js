@@ -64,8 +64,8 @@
   function warnaRgbStr(p) {
     var hex = C.warnaPersen(p);
     var m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex);
-    if (!m) return "90,90,90";
-    return parseInt(m[1], 16) + "," + parseInt(m[2], 16) + "," + parseInt(m[3], 16);
+    if (!m) return [90, 90, 90];
+    return [parseInt(m[1], 16), parseInt(m[2], 16), parseInt(m[3], 16)];
   }
 
   /* ---------- header & footer ---------- */
@@ -96,11 +96,11 @@
     doc.setFont("helvetica", "normal");
     doc.setFontSize(8.5);
     doc.setTextColor(115, 115, 115);
-    if (sub) doc.text(sub, 10, 40);
+    if (sub) doc.text(sub, 10, 41);
 
     if (metaRows && metaRows.length) {
       table(doc, {
-        startY: 43,
+        startY: 44.5,
         margin: { left: 10, right: 10 },
         theme: "grid",
         styles: { font: "helvetica", fontSize: 8, cellPadding: 1.6, lineColor: [225, 225, 225] },
