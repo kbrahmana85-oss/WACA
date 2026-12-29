@@ -14,7 +14,7 @@
   // Contoh: "https://script.google.com/macros/s/AKfycb...../exec"
   // Kosongkan kembali untuk kembali ke mode demo.
   // ==========================================================
-  var WACA_API_URL = "";
+  var WACA_API_URL = "https://script.google.com/macros/s/AKfycbyR9G4g0RBNahCUkgRXAzzzWbjXCKsdDNIw7TyMka4sEHlIbzuz3f9jZ7Zh-R0F0Wp3/exec";
 
   // Override dari localStorage (dipakai halaman pengaturan bila ada)
   try {
